@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Donet\\Chapter2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3F9EE78-45BE-F034-E1D6-087A8CA27183}|Chapter2\\Chapter2.csproj|g:\\donet\\chapter2\\chapter2\\chapter2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D3F9EE78-45BE-F034-E1D6-087A8CA27183}|Chapter2\\Chapter2.csproj|solutionrelative:chapter2\\chapter2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3F9EE78-45BE-F034-E1D6-087A8CA27183}|Chapter2\\Chapter2.csproj|g:\\donet\\chapter2\\chapter2\\ifstatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3F9EE78-45BE-F034-E1D6-087A8CA27183}|Chapter2\\Chapter2.csproj|solutionrelative:chapter2\\ifstatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3F9EE78-45BE-F034-E1D6-087A8CA27183}|Chapter2\\Chapter2.csproj|g:\\donet\\chapter2\\chapter2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3F9EE78-45BE-F034-E1D6-087A8CA27183}|Chapter2\\Chapter2.csproj|solutionrelative:chapter2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3F9EE78-45BE-F034-E1D6-087A8CA27183}|Chapter2\\Chapter2.csproj|g:\\donet\\chapter2\\chapter2\\parametermodifier .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3F9EE78-45BE-F034-E1D6-087A8CA27183}|Chapter2\\Chapter2.csproj|solutionrelative:chapter2\\parametermodifier .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Donet\\Chapter2\\Chapter2\\Program.cs",
+              "RelativeDocumentMoniker": "Chapter2\\Program.cs",
+              "ToolTip": "G:\\Donet\\Chapter2\\Chapter2\\Program.cs",
+              "RelativeToolTip": "Chapter2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T02:11:33.357Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ParameterModifier .cs",
+              "DocumentMoniker": "G:\\Donet\\Chapter2\\Chapter2\\ParameterModifier .cs",
+              "RelativeDocumentMoniker": "Chapter2\\ParameterModifier .cs",
+              "ToolTip": "G:\\Donet\\Chapter2\\Chapter2\\ParameterModifier .cs",
+              "RelativeToolTip": "Chapter2\\ParameterModifier .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T02:17:08.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Chapter2.csproj",
+              "DocumentMoniker": "G:\\Donet\\Chapter2\\Chapter2\\Chapter2.csproj",
+              "RelativeDocumentMoniker": "Chapter2\\Chapter2.csproj",
+              "ToolTip": "G:\\Donet\\Chapter2\\Chapter2\\Chapter2.csproj",
+              "RelativeToolTip": "Chapter2\\Chapter2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-23T03:39:08.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ifstatement.cs",
+              "DocumentMoniker": "G:\\Donet\\Chapter2\\Chapter2\\ifstatement.cs",
+              "RelativeDocumentMoniker": "Chapter2\\ifstatement.cs",
+              "ToolTip": "G:\\Donet\\Chapter2\\Chapter2\\ifstatement.cs",
+              "RelativeToolTip": "Chapter2\\ifstatement.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T03:38:33.425Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+G:\Donet\Chapter2\Chapter2\bin\Debug\net10.0\Chapter2.exe
+G:\Donet\Chapter2\Chapter2\bin\Debug\net10.0\Chapter2.deps.json
+G:\Donet\Chapter2\Chapter2\bin\Debug\net10.0\Chapter2.runtimeconfig.json
+G:\Donet\Chapter2\Chapter2\bin\Debug\net10.0\Chapter2.dll
+G:\Donet\Chapter2\Chapter2\bin\Debug\net10.0\Chapter2.pdb
+G:\Donet\Chapter2\Chapter2\obj\Debug\net10.0\Chapter2.GeneratedMSBuildEditorConfig.editorconfig
+G:\Donet\Chapter2\Chapter2\obj\Debug\net10.0\Chapter2.AssemblyInfoInputs.cache
+G:\Donet\Chapter2\Chapter2\obj\Debug\net10.0\Chapter2.AssemblyInfo.cs
+G:\Donet\Chapter2\Chapter2\obj\Debug\net10.0\Chapter2.csproj.CoreCompileInputs.cache
+G:\Donet\Chapter2\Chapter2\obj\Debug\net10.0\Chapter2.dll
+G:\Donet\Chapter2\Chapter2\obj\Debug\net10.0\refint\Chapter2.dll
+G:\Donet\Chapter2\Chapter2\obj\Debug\net10.0\Chapter2.pdb
+G:\Donet\Chapter2\Chapter2\obj\Debug\net10.0\Chapter2.genruntimeconfig.cache
+G:\Donet\Chapter2\Chapter2\obj\Debug\net10.0\ref\Chapter2.dll
